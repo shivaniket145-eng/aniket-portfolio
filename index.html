@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aniket | Data Analyst & MIS Executive</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --t:#00d4af;--td:rgba(0,212,175,.11);--dk:#07100e;--dk2:#0d1512;
+  --dk3:#111a17;--card:#101917;--bd:rgba(0,212,175,.15);
+  --tx:#deecea;--mu:#5e8079;--wh:#fff;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--dk);color:var(--tx);font-family:'DM Sans',sans-serif;font-weight:300;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+img,svg{display:block}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;justify-content:space-between;align-items:center;padding:16px 60px;background:rgba(7,16,14,.9);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,212,175,.08)}
+.logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.2rem;color:var(--wh)}.logo span{color:var(--t)}
+.nav-links{display:flex;gap:30px;list-style:none}
+.nav-links a{color:var(--mu);font-size:.8rem;font-weight:500;letter-spacing:.4px;transition:color .2s}.nav-links a:hover{color:var(--t)}
+.nav-cta{background:var(--t);color:var(--dk);padding:8px 20px;border-radius:3px;font-size:.78rem;font-weight:600;cursor:pointer;transition:background .2s}.nav-cta:hover{background:#00b898}
+
+/* ── HERO ── */
+#hero{min-height:100vh;display:grid;grid-template-columns:1fr 380px;align-items:center;gap:60px;padding:110px 60px 60px;position:relative;overflow:hidden}
+.grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(0,212,175,.025)1px,transparent 1px),linear-gradient(90deg,rgba(0,212,175,.025)1px,transparent 1px);background-size:55px 55px}
+.hero-glow{position:absolute;width:600px;height:600px;background:radial-gradient(circle,rgba(0,212,175,.06)0%,transparent 65%);right:-80px;top:50%;transform:translateY(-50%);pointer-events:none}
+.htag{display:inline-flex;align-items:center;gap:8px;background:var(--td);border:1px solid var(--bd);color:var(--t);font-size:.67rem;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;padding:6px 14px;border-radius:2px;margin-bottom:22px;width:fit-content}
+.htag-dot{width:6px;height:6px;background:var(--t);border-radius:50%;animation:blink 1.4s infinite;flex-shrink:0}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}
+.hname{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(3rem,5.5vw,5.5rem);line-height:.96;letter-spacing:-2px;color:var(--wh);margin-bottom:8px}
+.hname .ac{color:var(--t)}
+.hrole{font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:600;color:var(--mu);margin-bottom:22px}
+.hdesc{font-size:.9rem;line-height:1.85;color:var(--mu);max-width:440px;margin-bottom:34px}
+.hstats{display:flex;gap:32px;margin-bottom:38px}
+.stn{font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;color:var(--t);line-height:1}
+.stl{font-size:.63rem;color:var(--mu);letter-spacing:1.5px;text-transform:uppercase;margin-top:4px}
+.hbtns{display:flex;gap:12px;flex-wrap:wrap}
+.bp{background:var(--t);color:var(--dk);border:none;padding:12px 26px;font-family:'DM Sans',sans-serif;font-weight:600;font-size:.83rem;border-radius:3px;cursor:pointer;transition:all .22s;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.bp:hover{background:#00b898;transform:translateY(-2px)}
+.bgo{background:transparent;color:var(--tx);border:1px solid var(--bd);padding:12px 26px;font-family:'DM Sans',sans-serif;font-weight:500;font-size:.83rem;border-radius:3px;cursor:pointer;transition:all .22s;white-space:nowrap}
+.bgo:hover{border-color:var(--t);color:var(--t)}
+
+/* Hero Card */
+.hcard{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:26px;position:relative;overflow:hidden;flex-shrink:0}
+.hcard::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--t),transparent)}
+.havt{width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,var(--t),#005c4d);display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:800;color:var(--dk);margin-bottom:14px;flex-shrink:0}
+.hcard h3{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;margin-bottom:3px;color:var(--wh)}
+.hcard-role{font-size:.73rem;color:var(--t);margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:16px}
+.chip{background:var(--td);border:1px solid var(--bd);color:var(--t);font-size:.63rem;padding:3px 8px;border-radius:2px;white-space:nowrap}
+.cm{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-top:1px solid rgba(255,255,255,.05);gap:12px}
+.cm span:first-child{font-size:.72rem;color:var(--mu);flex-shrink:0}
+.cm span:last-child{font-size:.72rem;color:var(--t);font-weight:500;text-align:right}
+.fbadge{position:absolute;top:14px;right:14px;background:var(--t);color:var(--dk);font-family:'Syne',sans-serif;font-weight:800;font-size:.62rem;padding:4px 10px;border-radius:12px;letter-spacing:.8px}
+
+/* ── SECTION BASE ── */
+section{padding:88px 60px}
+.slbl{font-size:.67rem;font-weight:600;color:var(--t);letter-spacing:3px;text-transform:uppercase;margin-bottom:10px}
+.stitle{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.9rem,3.8vw,2.9rem);letter-spacing:-1px;color:var(--wh);margin-bottom:14px;line-height:1.1}
+.stitle .ac{color:var(--t)}
+.ssub{font-size:.89rem;color:var(--mu);max-width:560px;line-height:1.85;margin-bottom:50px}
+
+/* ── SUMMARY ── */
+#summary{background:var(--dk2);border-top:1px solid var(--bd);border-bottom:1px solid var(--bd)}
+.sum-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.sum-text p{font-size:.88rem;line-height:1.9;color:var(--mu);margin-bottom:14px}
+.sum-text p strong{color:var(--t);font-weight:500}
+.vbox{background:var(--card);border:1px solid var(--bd);border-radius:7px;padding:22px;position:relative;overflow:hidden;margin-bottom:14px}
+.vbox::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--t)}
+.vbox h4{font-family:'Syne',sans-serif;font-size:.66rem;letter-spacing:2px;color:var(--t);text-transform:uppercase;margin-bottom:12px}
+.vi{display:flex;align-items:flex-start;gap:10px;margin-bottom:9px;font-size:.84rem;color:var(--tx);line-height:1.55}
+.vi-arrow{color:var(--t);font-weight:700;flex-shrink:0;font-size:.9rem;margin-top:1px}
+
+/* ── SKILLS ── */
+#skills{background:var(--dk)}
+.sk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sk-card{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:22px;transition:all .3s;position:relative;overflow:hidden;cursor:default}
+.sk-card::before{content:'';position:absolute;inset:0;background:var(--td);opacity:0;transition:opacity .3s}
+.sk-card:hover::before{opacity:1}
+.sk-card:hover{border-color:var(--t);transform:translateY(-3px)}
+.ski{width:38px;height:38px;background:var(--td);border:1px solid var(--bd);border-radius:7px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;position:relative;z-index:1;flex-shrink:0}
+.sk-card h3{font-family:'Syne',sans-serif;font-weight:700;font-size:.92rem;color:var(--wh);margin-bottom:8px;position:relative;z-index:1}
+.sktags{display:flex;flex-wrap:wrap;gap:5px;position:relative;z-index:1}
+.skt{font-size:.67rem;color:var(--mu);background:rgba(255,255,255,.04);padding:3px 7px;border-radius:2px}
+
+/* ── PROJECTS ── */
+#projects{background:var(--dk2)}
+.proj-grid{display:flex;flex-direction:column;gap:24px}
+.proj-card{background:var(--card);border:1px solid var(--bd);border-radius:10px;overflow:hidden;transition:border-color .3s}
+.proj-card:hover{border-color:rgba(0,212,175,.32)}
+.proj-inner{display:grid;grid-template-columns:1fr 1.35fr}
+.proj-inner.rev{grid-template-columns:1.35fr 1fr}
+.proj-info{padding:32px;display:flex;flex-direction:column;justify-content:center;border-right:1px solid var(--bd)}
+.proj-inner.rev .proj-info{border-right:none;border-left:1px solid var(--bd)}
+.pbadge{display:inline-block;font-size:.61rem;font-weight:600;letter-spacing:1.8px;text-transform:uppercase;color:var(--t);background:var(--td);border:1px solid var(--bd);padding:4px 10px;border-radius:2px;margin-bottom:12px;width:fit-content}
+.proj-info h3{font-family:'Syne',sans-serif;font-weight:700;font-size:1.15rem;color:var(--wh);margin-bottom:10px;letter-spacing:-.3px;line-height:1.25}
+.proj-info p{font-size:.84rem;line-height:1.75;color:var(--mu);margin-bottom:18px;flex-grow:1}
+.tstack{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:20px}
+.tech{font-size:.64rem;color:var(--t);background:var(--td);border:1px solid var(--bd);padding:3px 8px;border-radius:2px;white-space:nowrap}
+.demo-btn{display:inline-flex;align-items:center;gap:8px;background:var(--t);color:var(--dk);font-weight:600;font-size:.78rem;padding:9px 20px;border-radius:3px;border:none;cursor:pointer;transition:all .22s;width:fit-content;font-family:'DM Sans',sans-serif}
+.demo-btn:hover{background:#00b898;transform:translateY(-2px)}
+.proj-preview{position:relative;overflow:hidden;background:var(--dk3);display:flex;flex-direction:column}
+
+/* ── MODAL ── */
+.modal-overlay{display:none;position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.88);backdrop-filter:blur(10px);align-items:center;justify-content:center;padding:20px}
+.modal-overlay.open{display:flex}
+.modal-box{background:var(--dk2);border:1px solid var(--bd);border-radius:12px;width:100%;max-width:1080px;max-height:90vh;overflow:hidden;display:flex;flex-direction:column}
+.modal-header{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--bd);background:var(--dk3);flex-shrink:0}
+.win-dots{display:flex;gap:6px;flex-shrink:0}
+.wd{width:11px;height:11px;border-radius:50%}
+.url-bar{background:rgba(255,255,255,.06);border-radius:20px;padding:4px 14px;font-size:.7rem;color:var(--mu);flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.modal-title-txt{font-family:'Syne',sans-serif;font-weight:700;font-size:.82rem;color:var(--wh);white-space:nowrap}
+.modal-close{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.06);border:1px solid var(--bd);color:var(--mu);font-size:1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s;flex-shrink:0;line-height:1}
+.modal-close:hover{background:var(--t);color:var(--dk);border-color:var(--t)}
+.modal-body{overflow-y:auto;flex:1}
+
+/* ── DASHBOARD SHARED ── */
+.kpi-grid{display:grid;gap:10px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:6px;padding:14px}
+.kpi-lbl{font-size:.62rem;color:var(--mu);letter-spacing:.8px;text-transform:uppercase;margin-bottom:6px}
+.kpi-val{font-family:'Syne',sans-serif;font-size:1.45rem;font-weight:800;color:var(--wh);line-height:1}
+.kpi-chg{font-size:.67rem;margin-top:5px}
+.up{color:#4ade80}.dn{color:#f87171}
+.db-pad{padding:18px}
+.db-title{font-family:'Syne',sans-serif;font-size:.8rem;font-weight:700;color:var(--wh);margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px}
+.db-title span{font-size:.65rem;color:var(--mu);font-weight:300}
+.prog-wrap{margin-bottom:7px}
+.prog-top{display:flex;justify-content:space-between;font-size:.7rem;margin-bottom:4px;gap:8px}
+.prog-top span:first-child{color:var(--mu)}.prog-top span:last-child{color:var(--wh);font-weight:500;white-space:nowrap}
+.prog-bar{height:7px;background:rgba(255,255,255,.07);border-radius:4px;overflow:hidden}
+.prog-fill{height:100%;border-radius:4px;background:linear-gradient(90deg,var(--t),#006655)}
+.chart-bars{display:flex;align-items:flex-end;gap:4px;height:100px}
+.cbar-wrap{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0}
+.cbar{width:100%;border-radius:2px 2px 0 0;background:linear-gradient(180deg,var(--t),#004d3f)}
+.cbar-lbl{font-size:.55rem;color:var(--mu)}
+.heat-strip{display:flex;gap:3px}
+.heat-cell{flex:1;height:24px;border-radius:2px}
+.dt{width:100%;border-collapse:collapse;font-size:.73rem}
+.dt th{font-size:.6rem;color:var(--mu);text-transform:uppercase;letter-spacing:.8px;padding:7px 10px;text-align:left;border-bottom:1px solid var(--bd);white-space:nowrap}
+.dt td{padding:7px 10px;border-bottom:1px solid rgba(255,255,255,.04);color:var(--tx);max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dt tr:hover td{background:rgba(0,212,175,.04)}
+.status-pill{display:inline-block;font-size:.61rem;font-weight:600;padding:3px 8px;border-radius:2px;white-space:nowrap}
+.s-rec{background:rgba(74,222,128,.12);color:#4ade80}
+.s-pro{background:rgba(0,212,175,.12);color:var(--t)}
+.s-pen{background:rgba(251,191,36,.12);color:#fbbf24}
+.s-del{background:rgba(248,113,113,.12);color:#f87171}
+
+/* CRM sidebar */
+.crm-wrap{display:grid;grid-template-columns:170px 1fr;min-height:480px}
+.crm-side{background:var(--dk);border-right:1px solid var(--bd);padding:14px 0;display:flex;flex-direction:column}
+.crm-logo-bar{font-family:'Syne',sans-serif;font-weight:800;font-size:.82rem;color:var(--wh);padding:0 14px 14px;border-bottom:1px solid var(--bd);margin-bottom:10px}
+.crm-logo-bar span{color:var(--t)}
+.crm-mi{display:flex;align-items:center;gap:8px;padding:8px 14px;font-size:.73rem;color:var(--mu);cursor:pointer;transition:all .18s;border-left:2px solid transparent;white-space:nowrap}
+.crm-mi:hover,.crm-mi.active{color:var(--t);background:var(--td);border-left-color:var(--t)}
+.crm-badge{background:var(--t);color:var(--dk);font-size:.54rem;font-weight:700;padding:2px 5px;border-radius:8px;margin-left:auto}
+.crm-main{padding:18px;overflow:auto}
+
+/* TaskFlow */
+.tf-wrap{display:grid;grid-template-columns:170px 1fr;min-height:480px}
+.tf-side{background:var(--dk);border-right:1px solid var(--bd);padding:14px 0}
+.tf-logo-bar{font-family:'Syne',sans-serif;font-weight:800;font-size:.85rem;padding:0 14px 14px;border-bottom:1px solid var(--bd);margin-bottom:10px;color:var(--wh)}
+.tf-logo-bar span{color:var(--t)}
+.tf-mi{display:flex;align-items:center;gap:8px;padding:8px 14px;font-size:.73rem;color:var(--mu);cursor:pointer;border-left:2px solid transparent;transition:all .18s;white-space:nowrap}
+.tf-mi:hover,.tf-mi.active{color:var(--t);background:var(--td);border-left-color:var(--t)}
+.tf-main{padding:18px;overflow:auto}
+.kanban{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.kcol{background:var(--dk3);border:1px solid var(--bd);border-radius:6px;padding:10px}
+.kch{font-size:.67rem;font-weight:700;letter-spacing:.8px;text-transform:uppercase;margin-bottom:8px;padding-bottom:7px;border-bottom:1px solid var(--bd);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kch.tc{color:var(--t)}.kch.gc{color:#4ade80}.kch.rc{color:#f87171}.kch.yc{color:#fbbf24}
+.ktask{background:var(--card);border:1px solid var(--bd);border-radius:4px;padding:9px;margin-bottom:7px}
+.ktask-title{color:var(--tx);font-weight:500;margin-bottom:5px;font-size:.71rem;line-height:1.4}
+.ktask-meta{display:flex;justify-content:space-between;font-size:.62rem;gap:4px;flex-wrap:wrap}
+.ktask-person{color:var(--t);font-size:.62rem;margin-top:4px}
+.due-ok{color:#4ade80}.due-late{color:#f87171}
+
+/* Social */
+.sm-wrap{padding:18px}
+.sm-tabs{display:flex;gap:0;border-bottom:1px solid var(--bd);margin-bottom:16px}
+.sm-tab{display:flex;align-items:center;gap:6px;font-size:.73rem;padding:8px 16px;cursor:pointer;color:var(--mu);border-bottom:2px solid transparent;transition:all .2s;white-space:nowrap}
+.sm-tab.active{color:var(--t);border-bottom-color:var(--t)}
+.sm-bar-row{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.sm-bar-lbl{font-size:.64rem;color:var(--mu);width:52px;text-align:right;flex-shrink:0;white-space:nowrap}
+.sm-bar-track{flex:1;height:7px;background:rgba(255,255,255,.07);border-radius:4px;overflow:hidden}
+.sm-bar-fill{height:100%;border-radius:4px;background:var(--t)}
+.sm-bar-val{font-size:.64rem;color:var(--t);font-weight:500;width:32px;flex-shrink:0;text-align:right}
+
+/* Contact Form */
+.cf-wrap{display:grid;grid-template-columns:1fr 1fr;min-height:460px}
+.cf-form{padding:26px;border-right:1px solid var(--bd)}
+.cf-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:.95rem;color:var(--wh);margin-bottom:4px}
+.cf-logo span{color:var(--t)}
+.cf-sub{font-size:.7rem;color:var(--mu);margin-bottom:20px;line-height:1.5}
+.cf-label{display:block;font-size:.65rem;color:var(--mu);letter-spacing:.8px;text-transform:uppercase;margin-bottom:5px}
+.cf-input{width:100%;background:var(--dk3);border:1px solid var(--bd);border-radius:3px;padding:8px 11px;color:var(--tx);font-family:'DM Sans',sans-serif;font-size:.79rem;outline:none;transition:border-color .2s;margin-bottom:11px}
+.cf-input:focus{border-color:var(--t)}
+.cf-textarea{width:100%;background:var(--dk3);border:1px solid var(--bd);border-radius:3px;padding:8px 11px;color:var(--tx);font-family:'DM Sans',sans-serif;font-size:.79rem;outline:none;resize:none;height:54px;margin-bottom:11px;transition:border-color .2s}
+.cf-submit{background:var(--t);color:var(--dk);border:none;width:100%;padding:10px;border-radius:3px;font-weight:700;font-size:.8rem;cursor:pointer;font-family:'DM Sans',sans-serif;transition:background .2s}
+.cf-submit:hover{background:#00b898}
+.cf-right{padding:26px;display:flex;flex-direction:column;gap:14px}
+.qr-box{background:var(--dk3);border:1px solid var(--bd);border-radius:7px;padding:18px;text-align:center;flex-shrink:0}
+.qr-title{font-family:'Syne',sans-serif;font-size:.68rem;font-weight:700;color:var(--t);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:10px}
+.qr-dl{display:inline-flex;align-items:center;gap:6px;background:var(--td);border:1px solid var(--bd);color:var(--t);font-size:.7rem;font-weight:500;padding:6px 14px;border-radius:3px;cursor:pointer;margin-top:10px;transition:all .2s}
+.qr-dl:hover{background:var(--t);color:var(--dk)}
+.recent-box{background:var(--dk3);border:1px solid var(--bd);border-radius:7px;padding:14px;flex:1}
+.recent-box h4{font-family:'Syne',sans-serif;font-size:.67rem;color:var(--t);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:10px}
+.contact-row{display:flex;align-items:center;gap:9px;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.04)}
+.contact-row:last-child{border-bottom:none}
+.cr-av{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--t),#004d3f);display:flex;align-items:center;justify-content:center;font-size:.64rem;font-weight:700;color:var(--dk);flex-shrink:0}
+.cr-name{color:var(--tx);font-size:.73rem;font-weight:500}.cr-loc{color:var(--mu);font-size:.63rem}
+
+/* Power BI */
+.pbi-wrap{padding:18px}
+.pbi-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;flex-wrap:wrap;gap:8px}
+.pbi-header h2{font-family:'Syne',sans-serif;font-weight:700;font-size:.9rem;color:var(--wh)}
+.pbi-filters{display:flex;gap:6px;flex-wrap:wrap}
+.pf{background:var(--dk3);border:1px solid var(--bd);border-radius:2px;padding:4px 11px;font-size:.7rem;color:var(--mu);cursor:pointer;white-space:nowrap}
+.pf.active{border-color:var(--t);color:var(--t);background:var(--td)}
+.month-bars{display:flex;align-items:flex-end;gap:4px;height:90px}
+.mb{flex:1;border-radius:2px 2px 0 0;background:linear-gradient(180deg,var(--t),#003);min-width:0}
+.month-lbls{display:flex;gap:4px;margin-top:4px}
+.ml{flex:1;text-align:center;font-size:.54rem;color:var(--mu);min-width:0}
+
+/* ── EXPERIENCE ── */
+#experience{background:var(--dk)}
+.exp-wrap{position:relative}
+.exp-wrap::before{content:'';position:absolute;left:19px;top:0;bottom:0;width:1px;background:var(--bd)}
+.exp-item{display:grid;grid-template-columns:48px 1fr;gap:18px;margin-bottom:36px}
+.exp-dot{width:38px;height:38px;background:var(--card);border:2px solid var(--t);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;position:relative;z-index:1}
+.exp-cnt{background:var(--card);border:1px solid var(--bd);border-radius:7px;padding:22px}
+.exp-meta{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:5px;flex-wrap:wrap;gap:8px}
+.exp-co{font-family:'Syne',sans-serif;font-weight:700;font-size:.98rem;color:var(--wh)}
+.exp-period{font-size:.68rem;color:var(--t);background:var(--td);border:1px solid var(--bd);padding:3px 10px;border-radius:2px;white-space:nowrap}
+.exp-role{font-size:.77rem;color:var(--t);margin-bottom:11px;font-weight:500}
+.exp-pts{list-style:none}
+.exp-pts li{font-size:.84rem;color:var(--mu);line-height:1.6;margin-bottom:6px;padding-left:14px;position:relative}
+.exp-pts li::before{content:'▸';color:var(--t);position:absolute;left:0;font-size:.7rem;top:2px}
+
+/* ── CONTACT ── */
+#contact{background:var(--dk2);text-align:center}
+.ct-inner{max-width:580px;margin:0 auto}
+.ct-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px}
+.ct-card{background:var(--card);border:1px solid var(--bd);border-radius:7px;padding:20px 12px;display:flex;flex-direction:column;align-items:center;gap:9px;transition:all .22s}
+.ct-card:hover{border-color:var(--t);transform:translateY(-3px)}
+.ct-ico{width:40px;height:40px;background:var(--td);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ct-card strong{font-family:'Syne',sans-serif;font-size:.8rem;color:var(--wh);display:block;margin-bottom:2px}
+.ct-card span{font-size:.74rem;color:var(--mu);text-align:center;line-height:1.4;word-break:break-all}
+
+footer{background:var(--dk);border-top:1px solid var(--bd);padding:20px 60px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:.74rem;color:var(--mu)}
+
+/* ── FADE IN ── */
+.fin{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.fin.vis{opacity:1;transform:translateY(0)}
+
+/* ── SVG ICONS ── */
+.ico{width:18px;height:18px;stroke:var(--t);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.ico-sm{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+
+@media(max-width:960px){
+  nav{padding:14px 20px}.nav-links{display:none}
+  section,#hero{padding:70px 20px}
+  #hero{grid-template-columns:1fr}.hcard{display:none}
+  .sum-grid,.sk-grid,.crm-wrap,.tf-wrap,.cf-wrap{grid-template-columns:1fr}
+  .proj-inner,.proj-inner.rev{grid-template-columns:1fr}
+  .proj-info{border-right:none!important;border-left:none!important;border-bottom:1px solid var(--bd)}
+  .kpi-grid{grid-template-columns:repeat(2,1fr)}
+  .kanban{grid-template-columns:repeat(2,1fr)}
+  .ct-grid{grid-template-columns:1fr}
+  footer{padding:18px 20px;flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">Aniket<span>.</span></div>
+  <ul class="nav-links">
+    <li><a href="#summary">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="mailto:shivaniket145@gmail.com" class="nav-cta">Hire Me</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="grid-bg"></div>
+  <div class="hero-glow"></div>
+  <div style="position:relative;z-index:2">
+    <div class="htag"><div class="htag-dot"></div>Open to Opportunities</div>
+    <h1 class="hname">Hello, I'm<br><span class="ac">Aniket.</span></h1>
+    <div class="hrole">Data Analyst &amp; MIS Executive</div>
+    <p class="hdesc">Operations &amp; CRM professional with an <strong style="color:var(--t);font-weight:500">AI-driven</strong> focus on process optimization, data management, and workflow automation — turning raw data into actionable intelligence.</p>
+    <div class="hstats">
+      <div><div class="stn">3+</div><div class="stl">Years Exp.</div></div>
+      <div><div class="stn">3</div><div class="stl">Companies</div></div>
+      <div><div class="stn">10+</div><div class="stl">Tools Mastered</div></div>
+    </div>
+    <div class="hbtns">
+      <a href="#projects" class="bp">View Live Demos
+        <svg class="ico-sm" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="mailto:shivaniket145@gmail.com" class="bgo">Get In Touch</a>
+    </div>
+  </div>
+  <div class="hcard" style="position:relative;z-index:2">
+    <div class="fbadge">AVAILABLE</div>
+    <div class="havt">A</div>
+    <h3>Aniket</h3>
+    <div class="hcard-role">MIS Executive · MR. LIGHT Experience Centre</div>
+    <div class="chips">
+      <span class="chip">Power BI</span>
+      <span class="chip">Apps Script</span>
+      <span class="chip">Advanced Excel</span>
+      <span class="chip">CRM Systems</span>
+    </div>
+    <div class="cm"><span>Education</span><span>B.Com · CCSU Meerut</span></div>
+    <div class="cm"><span>Certification</span><span>ADITSM · Power BI</span></div>
+    <div class="cm"><span>Contact</span><span>+91 87915 44751</span></div>
+  </div>
+</section>
+
+<!-- SUMMARY -->
+<section id="summary">
+  <div class="slbl">Professional Summary</div>
+  <h2 class="stitle">AI-Driven <span class="ac">Operations</span> Expert.</h2>
+  <div class="sum-grid">
+    <div class="sum-text">
+      <p>Operations and CRM professional with a strong focus on <strong>AI-driven process optimization</strong>, data management, and workflow automation. Experienced in leveraging structured data and intelligent workflows to enhance efficiency, reduce manual effort, and improve decision-making.</p>
+      <p>Skilled in managing CRM systems, data validation, and reporting, with the ability to identify inefficiencies and implement <strong>smarter, tech-enabled solutions</strong>. Actively involved in improving operational processes such as Automation Challan formats, delegation tracking systems, and task monitoring frameworks.</p>
+      <p>Demonstrates a <strong>forward-thinking mindset</strong> by integrating AI tools and automation concepts into daily workflows for better productivity, faster execution, and scalable operations.</p>
+    </div>
+    <div>
+      <div class="vbox">
+        <h4>Value Proposition</h4>
+        <div class="vi"><span class="vi-arrow">→</span>Blend of operations expertise + AI-driven thinking</div>
+        <div class="vi"><span class="vi-arrow">→</span>Transforming manual processes into efficient, scalable systems</div>
+        <div class="vi"><span class="vi-arrow">→</span>Data-first approach minimizing errors and improving visibility</div>
+        <div class="vi"><span class="vi-arrow">→</span>Seamless coordination across sales, warehouse &amp; field teams</div>
+      </div>
+      <div class="vbox">
+        <h4>Core Responsibilities</h4>
+        <div class="vi"><span class="vi-arrow">→</span>Manage CRM data with accuracy using structured workflows</div>
+        <div class="vi"><span class="vi-arrow">→</span>Conduct meetings and generate insight-driven summaries</div>
+        <div class="vi"><span class="vi-arrow">→</span>Track and analyze project status to identify delays &amp; risks</div>
+        <div class="vi"><span class="vi-arrow">→</span>Coordinate with warehouse, sales &amp; field teams</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="slbl">Technical Arsenal</div>
+  <h2 class="stitle">What I <span class="ac">Work With.</span></h2>
+  <p class="ssub">A full-stack of data, reporting, and automation tools used across real enterprise projects.</p>
+  <div class="sk-grid">
+    <div class="sk-card fin">
+      <div class="ski">
+        <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+      </div>
+      <h3>Data &amp; Reporting</h3>
+      <div class="sktags"><span class="skt">Advanced Excel</span><span class="skt">VLOOKUP/HLOOKUP</span><span class="skt">Pivot Tables</span><span class="skt">Power BI</span><span class="skt">IMPORTRANGE</span></div>
+    </div>
+    <div class="sk-card fin">
+      <div class="ski">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+      </div>
+      <h3>Automation &amp; Scripts</h3>
+      <div class="sktags"><span class="skt">Google Apps Script</span><span class="skt">Sheets API</span><span class="skt">HTML Web Apps</span><span class="skt">Scheduled Triggers</span></div>
+    </div>
+    <div class="sk-card fin">
+      <div class="ski">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      </div>
+      <h3>CRM &amp; Operations</h3>
+      <div class="sktags"><span class="skt">CRM Management</span><span class="skt">Task Tracking</span><span class="skt">MIS Reports</span><span class="skt">Inventory Mgmt</span></div>
+    </div>
+    <div class="sk-card fin">
+      <div class="ski">
+        <svg class="ico" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+      </div>
+      <h3>Software Platforms</h3>
+      <div class="sktags"><span class="skt">MS Office Suite</span><span class="skt">Tally Prime/ERP.9</span><span class="skt">BUSY</span><span class="skt">Basic SQL</span></div>
+    </div>
+    <div class="sk-card fin">
+      <div class="ski">
+        <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      </div>
+      <h3>Web Technologies</h3>
+      <div class="sktags"><span class="skt">HTML5 / CSS3</span><span class="skt">JavaScript</span><span class="skt">Three.js 3D</span><span class="skt">Chart.js</span></div>
+    </div>
+    <div class="sk-card fin">
+      <div class="ski">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 0v20M2 12h20"/><path d="M12 2c-4 4-4 12 0 20M12 2c4 4 4 12 0 20"/></svg>
+      </div>
+      <h3>AI-Assisted Workflows</h3>
+      <div class="sktags"><span class="skt">Process Optimization</span><span class="skt">Smart Reporting</span><span class="skt">Insight Generation</span><span class="skt">Error Reduction</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="slbl">Portfolio — Click Any Project to Preview</div>
+  <h2 class="stitle">Live <span class="ac">Projects.</span></h2>
+  <p class="ssub">Every project below is real, deployed, and production-grade. Click <strong style="color:var(--t)">"Open Interactive Demo"</strong> to see each dashboard in action.</p>
+
+  <div class="proj-grid">
+
+    <!-- 1. SALES -->
+    <div class="proj-card fin">
+      <div class="proj-inner">
+        <div class="proj-info">
+          <span class="pbadge">Featured · Sales Intelligence</span>
+          <h3>Sales &amp; Purchase Intelligence Dashboard</h3>
+          <p>Real-time BI dashboard with Target Achievement Tracker, 12-month heat strips, salesperson performance bars, KPI cards with year-on-year comparisons, GST yearly filters, and 10-day interval forecasting — built on Google Apps Script + Sheets.</p>
+          <div class="tstack">
+            <span class="tech">Google Apps Script</span><span class="tech">Chart.js</span><span class="tech">GST Analytics</span><span class="tech">KPI Tracking</span>
+          </div>
+          <button class="demo-btn" onclick="openModal('sales')">
+            <svg class="ico-sm" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            Open Interactive Demo
+          </button>
+        </div>
+        <div class="proj-preview" id="prev-sales"></div>
+      </div>
+    </div>
+
+    <!-- 2. CRM -->
+    <div class="proj-card fin">
+      <div class="proj-inner rev">
+        <div class="proj-preview" id="prev-crm"></div>
+        <div class="proj-info">
+          <span class="pbadge">Enterprise CRM</span>
+          <h3>CRM Suite v11 — Full Enterprise System</h3>
+          <p>Complete CRM with Purchase Orders (OUS format), Quotations, Challans, Warehouse inventory, Stock Ledger, and Audit Log. Role-based access for Admin, CRM, and Purchase roles with automatic inventory management on status change.</p>
+          <div class="tstack">
+            <span class="tech">Google Apps Script</span><span class="tech">Role-Based Auth</span><span class="tech">Inventory Mgmt</span><span class="tech">Audit Log</span>
+          </div>
+          <button class="demo-btn" onclick="openModal('crm')">
+            <svg class="ico-sm" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            Open Interactive Demo
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. TASKFLOW -->
+    <div class="proj-card fin">
+      <div class="proj-inner">
+        <div class="proj-info">
+          <span class="pbadge">Task Management</span>
+          <h3>TaskFlow v13 — Job Assignment Dashboard</h3>
+          <p>Single-page task management app with credential-based login, admin/user roles, mobile-responsive kanban board, auto delay detection, automatic end-date recording on completion, and a review/approval workflow with 5 colour themes.</p>
+          <div class="tstack">
+            <span class="tech">Google Apps Script</span><span class="tech">Auth System</span><span class="tech">Kanban Board</span><span class="tech">Mobile Responsive</span>
+          </div>
+          <button class="demo-btn" onclick="openModal('taskflow')">
+            <svg class="ico-sm" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            Open Interactive Demo
+          </button>
+        </div>
+        <div class="proj-preview" id="prev-taskflow"></div>
+      </div>
+    </div>
+
+    <!-- 4. SOCIAL -->
+    <div class="proj-card fin">
+      <div class="proj-inner rev">
+        <div class="proj-preview" id="prev-social"></div>
+        <div class="proj-info">
+          <span class="pbadge">Analytics · 3D Visualization</span>
+          <h3>Social Media Analytics Dashboard</h3>
+          <p>Three.js-powered 3D analytics dashboard backed by a 20-column Google Sheet tracking Instagram, Facebook, and LinkedIn post data. Features 3D bar charts, donut charts, cylinder visualizations with Dark/Light/Neon themes and interactive month filters.</p>
+          <div class="tstack">
+            <span class="tech">Three.js 3D</span><span class="tech">Instagram Data</span><span class="tech">LinkedIn Data</span><span class="tech">Theme Switching</span>
+          </div>
+          <button class="demo-btn" onclick="openModal('social')">
+            <svg class="ico-sm" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            Open Interactive Demo
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. CONTACT FORM -->
+    <div class="proj-card fin">
+      <div class="proj-inner">
+        <div class="proj-info">
+          <span class="pbadge">Web App · Lead Capture</span>
+          <h3>Contact Form + QR Code Generator</h3>
+          <p>Dark luxury web app for MR. LIGHT ILLUMINATION. Captures Name, Address, Contact, and Email directly into Google Sheets. Auto-generates a live QR code from the deployment URL via QRCode.js — downloadable as PNG. Zero-friction lead capture system.</p>
+          <div class="tstack">
+            <span class="tech">Google Apps Script</span><span class="tech">QRCode.js</span><span class="tech">Sheets DB</span><span class="tech">PNG Export</span>
+          </div>
+          <button class="demo-btn" onclick="openModal('contact')">
+            <svg class="ico-sm" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            Open Interactive Demo
+          </button>
+        </div>
+        <div class="proj-preview" id="prev-contact"></div>
+      </div>
+    </div>
+
+    <!-- 6. POWER BI -->
+    <div class="proj-card fin">
+      <div class="proj-inner rev">
+        <div class="proj-preview" id="prev-pbi"></div>
+        <div class="proj-info">
+          <span class="pbadge">MIS Reporting</span>
+          <h3>Power BI MIS Reporting Suite</h3>
+          <p>Daily, weekly, and monthly MIS reports built in Power BI and Advanced Excel. Manages large datasets for sales, inventory, and customer service. Automated manual reporting processes, reducing errors and improving turnaround time significantly across departments.</p>
+          <div class="tstack">
+            <span class="tech">Power BI</span><span class="tech">Advanced Excel</span><span class="tech">Data Automation</span><span class="tech">MIS Reporting</span>
+          </div>
+          <button class="demo-btn" onclick="openModal('pbi')">
+            <svg class="ico-sm" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            Open Interactive Demo
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="slbl">Career Timeline</div>
+  <h2 class="stitle">Work <span class="ac">Experience.</span></h2>
+  <p class="ssub">3+ years of progressive MIS and operations roles — from data reporting to building full enterprise systems.</p>
+
+  <!-- Total XP bar — LRP 46.3% | F1 24.4% | MR.LIGHT 29.3% of 41 months total -->
+  <div style="background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:20px 24px;margin-bottom:44px;display:flex;flex-wrap:wrap;gap:20px;align-items:center">
+    <div style="font-family:'Syne',sans-serif;font-size:.7rem;font-weight:700;color:var(--t);letter-spacing:1.5px;text-transform:uppercase;flex-shrink:0">Total Experience</div>
+    <div style="flex:1;min-width:240px">
+      <div style="display:flex;gap:3px;height:10px;border-radius:5px;overflow:hidden">
+        <div style="width:46.3%;background:#006655;border-radius:5px 0 0 5px" title="LRP Captivator — 1 Year 7 Months"></div>
+        <div style="width:24.4%;background:#009977" title="F1 Info Solution — 10 Months"></div>
+        <div style="width:29.3%;background:var(--t);border-radius:0 5px 5px 0" title="MR. LIGHT — 1 Year (Current)"></div>
+      </div>
+      <div style="display:flex;gap:3px;margin-top:7px">
+        <div style="width:46.3%;font-size:.6rem;color:#009977;text-align:center;white-space:nowrap;overflow:hidden">LRP · 1Y 7M</div>
+        <div style="width:24.4%;font-size:.6rem;color:#00b898;text-align:center;white-space:nowrap;overflow:hidden">F1 · 10M</div>
+        <div style="width:29.3%;font-size:.6rem;color:var(--t);text-align:center;white-space:nowrap;overflow:hidden">MR. LIGHT · 1Y</div>
+      </div>
+    </div>
+    <div style="display:flex;gap:20px;flex-wrap:wrap">
+      <div style="text-align:center">
+        <div style="font-family:'Syne',sans-serif;font-size:1.6rem;font-weight:800;color:var(--t);line-height:1">3+</div>
+        <div style="font-size:.6rem;color:var(--mu);letter-spacing:1px;text-transform:uppercase;margin-top:3px">Yrs · 5 Mo</div>
+      </div>
+      <div style="text-align:center">
+        <div style="font-family:'Syne',sans-serif;font-size:1.6rem;font-weight:800;color:var(--t);line-height:1">3</div>
+        <div style="font-size:.6rem;color:var(--mu);letter-spacing:1px;text-transform:uppercase;margin-top:3px">Companies</div>
+      </div>
+      <div style="text-align:center">
+        <div style="font-family:'Syne',sans-serif;font-size:1.6rem;font-weight:800;color:var(--t);line-height:1">6</div>
+        <div style="font-size:.6rem;color:var(--mu);letter-spacing:1px;text-transform:uppercase;margin-top:3px">Live Projects</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="exp-wrap">
+
+    <!-- ① MR. LIGHT — CURRENT -->
+    <div class="exp-item fin">
+      <div class="exp-dot" style="border-color:var(--t);background:var(--td)">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--t)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+      </div>
+      <div class="exp-cnt" style="border-color:rgba(0,212,175,.3)">
+        <div class="exp-meta">
+          <div>
+            <div class="exp-co">MR. LIGHT ILLUMINATION — Experience Centre</div>
+            <div class="exp-role">MIS Executive &amp; Internal Tech Lead · Sultanpur, New Delhi</div>
+          </div>
+          <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex-shrink:0">
+            <div class="exp-period" style="background:var(--t);color:var(--dk);border:none">● Current</div>
+            <div style="font-size:.68rem;color:var(--wh);font-weight:500">Mar 2025 – Present</div>
+            <div style="font-size:.65rem;color:var(--t);font-weight:600">1 Year</div>
+          </div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:14px">
+          <span style="background:var(--td);border:1px solid var(--bd);color:var(--t);font-size:.62rem;padding:3px 8px;border-radius:2px">Experience Centre</span>
+          <span style="background:var(--td);border:1px solid var(--bd);color:var(--t);font-size:.62rem;padding:3px 8px;border-radius:2px">Sultanpur, New Delhi</span>
+          <span style="background:var(--td);border:1px solid var(--bd);color:var(--t);font-size:.62rem;padding:3px 8px;border-radius:2px">Google Apps Script</span>
+          <span style="background:var(--td);border:1px solid var(--bd);color:var(--t);font-size:.62rem;padding:3px 8px;border-radius:2px">Power BI</span>
+          <span style="background:var(--td);border:1px solid var(--bd);color:var(--t);font-size:.62rem;padding:3px 8px;border-radius:2px">AI Workflows</span>
+        </div>
+        <ul class="exp-pts">
+          <li>Serving as sole internal tech developer — designing, building, and maintaining all digital tools and operational systems for the Experience Centre from the ground up</li>
+          <li>Architected and deployed 6 full-stack Google Apps Script web apps: CRM Suite v11, Sales &amp; Purchase Intelligence Dashboard, TaskFlow v13, Social Media Analytics, Contact Form, and Site Boy Allocation Form</li>
+          <li>Built enterprise CRM with role-based access (Admin/CRM/Purchase), inventory auto-management, auto challan &amp; OUS numbering, and complete audit logging</li>
+          <li>Developed Sales BI Dashboard with real-time target tracking, KPI cards, GST forecasting with 10-day subtotals, and 12-month achievement heat strip</li>
+          <li>Automated key operational processes — reducing manual reporting effort and improving data accuracy across sales, warehouse, and field teams</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ② F1 INFO -->
+    <div class="exp-item fin">
+      <div class="exp-dot">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--t)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+      </div>
+      <div class="exp-cnt">
+        <div class="exp-meta">
+          <div>
+            <div class="exp-co">F1 Info Solution &amp; Services Pvt. Ltd.</div>
+            <div class="exp-role">MIS Executive · Noida, Sector 63, D-245</div>
+          </div>
+          <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex-shrink:0">
+            <div class="exp-period">Apr 2024 – Feb 2025</div>
+            <div style="font-size:.65rem;color:var(--t);font-weight:600">10 Months</div>
+          </div>
+        </div>
+        <ul class="exp-pts">
+          <li>Worked on daily, weekly, and monthly MIS reports using Excel, Power BI, and Google Sheets</li>
+          <li>Managed large datasets for sales, inventory, and customer service operations — ensuring accuracy and timely delivery</li>
+          <li>Supported management with actionable insights through structured dashboards to drive operational efficiency</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ③ LRP CAPTIVATOR -->
+    <div class="exp-item fin">
+      <div class="exp-dot">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--t)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      </div>
+      <div class="exp-cnt">
+        <div class="exp-meta">
+          <div>
+            <div class="exp-co">LRP Captivator</div>
+            <div class="exp-role">MIS Executive · Noida, Sector 63, B-4</div>
+          </div>
+          <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex-shrink:0">
+            <div class="exp-period">Aug 2022 – Mar 2024</div>
+            <div style="font-size:.65rem;color:var(--t);font-weight:600">1 Year 7 Months</div>
+          </div>
+        </div>
+        <ul class="exp-pts">
+          <li>First professional MIS role — collected and analyzed data to prepare dashboards and detailed performance reports for management</li>
+          <li>Coordinated with sales and warehouse teams to ensure data accuracy and timely reporting across departments</li>
+          <li>Automated manual reporting processes — reducing errors and significantly improving turnaround time</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="ct-inner">
+    <div class="slbl" style="text-align:center">Get In Touch</div>
+    <h2 class="stitle" style="text-align:center">Let's <span class="ac">Connect.</span></h2>
+    <p class="ssub" style="text-align:center;margin:0 auto">Open to Data Analyst and MIS Executive roles. Feel free to reach out for project demos, collaboration, or opportunities.</p>
+    <div class="ct-grid">
+      <a href="mailto:shivaniket145@gmail.com" class="ct-card">
+        <div class="ct-ico"><svg class="ico" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+        <div><strong>Email</strong><span>shivaniket145@gmail.com</span></div>
+      </a>
+      <a href="tel:+918791544751" class="ct-card">
+        <div class="ct-ico"><svg class="ico" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.42 2 2 0 0 1 3.6 1.25h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg></div>
+        <div><strong>Phone</strong><span>+91 87915 44751</span></div>
+      </a>
+      <div class="ct-card">
+        <div class="ct-ico"><svg class="ico" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div><strong>Location</strong><span>Noida Sector 63, UP – 201301</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="logo" style="font-size:.92rem">Aniket<span style="color:var(--t)">.</span></div>
+  <div>Data Analyst &amp; MIS Executive · Noida, India</div>
+  <div>B.Com · ADITSM · Power BI Certified</div>
+</footer>
+
+<!-- ═══════════ MODAL ═══════════ -->
+<div class="modal-overlay" id="modal" onclick="closeOnBg(event)">
+  <div class="modal-box">
+    <div class="modal-header">
+      <div class="win-dots">
+        <div class="wd" style="background:#ff5f57"></div>
+        <div class="wd" style="background:#ffbd2e"></div>
+        <div class="wd" style="background:#28c840"></div>
+      </div>
+      <div class="url-bar" id="modal-url">script.google.com/macros/s/...</div>
+      <div class="modal-title-txt" id="modal-title">Dashboard</div>
+      <button class="modal-close" onclick="closeModal()">&#x2715;</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<script>
+/* ─── ICONS ─── */
+const IC = {
+  monitor:`<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>`,
+  chart:`<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="var(--t)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>`,
+  user:`<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="var(--t)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>`,
+  check:`<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="#4ade80" stroke-width="2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>`,
+  arrow:`<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>`,
+  dl:`<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>`,
+  scan:`<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M7 12h10"/></svg>`,
+};
+
+/* ─── MODAL ─── */
+function openModal(id){
+  document.getElementById('modal').classList.add('open');
+  document.body.style.overflow='hidden';
+  const titles={sales:'Sales & Purchase Intelligence Dashboard',crm:'CRM Suite v11 — Enterprise System',taskflow:'TaskFlow v13 — Job Assignment Dashboard',social:'Social Media Analytics Dashboard',contact:'Contact Form + QR Code Generator',pbi:'Power BI MIS Reporting Suite'};
+  const urls={sales:'script.google.com/macros/s/mrlight-sales/exec',crm:'script.google.com/macros/s/mrlight-crm-v11/exec',taskflow:'script.google.com/macros/s/mrlight-taskflow-v13/exec',social:'script.google.com/macros/s/mrlight-social/exec',contact:'script.google.com/macros/s/mrlight-contact/exec',pbi:'app.powerbi.com/mrlight-mis-reports'};
+  document.getElementById('modal-title').textContent=titles[id];
+  document.getElementById('modal-url').textContent=urls[id];
+  document.getElementById('modal-body').innerHTML=buildDashboard(id);
+}
+function closeModal(){document.getElementById('modal').classList.remove('open');document.body.style.overflow='';}
+function closeOnBg(e){if(e.target===document.getElementById('modal'))closeModal();}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+function buildDashboard(id){
+  const m={'sales':buildSales,'crm':buildCRM,'taskflow':buildTaskflow,'social':buildSocial,'contact':buildContact,'pbi':buildPBI};
+  return m[id]?m[id]():'';
+}
+
+/* ─── SALES DASHBOARD ─── */
+function buildSales(){
+  const mo=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const sv=[142,168,195,178,210,245,198,232,267,289,312,0];
+  const mx=Math.max(...sv);
+  const hc=['#002a22','#003830','#004d40','#006050','#007a66','#009977','#00b898','#00b898','#00d4af','#00d4af','#00d4af','#111a17'];
+  const pp=[{n:'Alok',v:38},{n:'Sandeep',v:29},{n:'Mona',v:22},{n:'Tavleen',v:11}];
+  return `
+  <div style="border-bottom:1px solid var(--bd);display:flex;gap:0">
+    ${['Sales Overview','Purchase','Target Tracker','GST Forecast'].map((t,i)=>`<div style="font-size:.73rem;padding:10px 18px;cursor:pointer;color:${i===0?'var(--t)':'var(--mu)'};border-bottom:2px solid ${i===0?'var(--t)':'transparent'};white-space:nowrap">${t}</div>`).join('')}
+  </div>
+  <div class="db-pad">
+    <div class="kpi-grid" style="grid-template-columns:repeat(4,1fr);margin-bottom:16px">
+      ${[['₹28.5L','Total Sales 2025','↑ 18.4% vs 2024','up'],['82%','Target Achievement','On Track','up'],['₹9,240','Daily Run Rate','↑ 6.2% avg','up'],['₹4.22L','GST Collected','↑ 14.8% YoY','up']].map(([v,l,c,t])=>`<div class="kpi"><div class="kpi-lbl">${l}</div><div class="kpi-val">${v}</div><div class="kpi-chg ${t}">${c}</div></div>`).join('')}
+    </div>
+    <div style="background:var(--card);border:1px solid var(--bd);border-radius:7px;padding:16px;margin-bottom:14px">
+      <div class="db-title">Annual Target Progress <span>Target ₹35L · Achieved ₹28.5L</span></div>
+      <div class="prog-wrap"><div class="prog-top"><span>Achievement Rate</span><span>82% — ₹28.5L of ₹35L</span></div><div class="prog-bar"><div class="prog-fill" style="width:82%"></div></div></div>
+      <div style="margin-top:12px;font-size:.67rem;color:var(--mu);margin-bottom:6px">12-Month Heat Strip — Monthly Achievement %</div>
+      <div class="heat-strip">${mo.map((_,i)=>`<div class="heat-cell" style="background:${hc[i]};${i===11?'opacity:.25':''}" title="${mo[i]}"></div>`).join('')}</div>
+    </div>
+    <div style="display:grid;grid-template-columns:1.4fr 1fr;gap:14px">
+      <div style="background:var(--card);border:1px solid var(--bd);border-radius:7px;padding:16px">
+        <div class="db-title">Monthly Sales Chart <span>₹ Thousands · 2025</span></div>
+        <div class="chart-bars">${sv.map((v,i)=>`<div class="cbar-wrap"><div class="cbar" style="height:${v?Math.round((v/mx)*96):3}px;${i===11?'opacity:.18':''}"></div><div class="cbar-lbl">${mo[i][0]}</div></div>`).join('')}</div>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--bd);border-radius:7px;padding:16px">
+        <div class="db-title">Salesperson Performance</div>
+        ${pp.map(p=>`<div class="prog-wrap"><div class="prog-top"><span>${p.n}</span><span>${p.v}%</span></div><div class="prog-bar"><div class="prog-fill" style="width:${p.v}%"></div></div></div>`).join('')}
+      </div>
+    </div>
+    <div style="background:var(--card);border:1px solid var(--bd);border-radius:7px;padding:16px;margin-top:14px">
+      <div class="db-title">GST 10-Day Interval Subtotals <span>Mar 2025</span></div>
+      <table class="dt"><thead><tr><th>Period</th><th>Sales</th><th>GST 18%</th><th>GST 28%</th><th>Total Tax</th><th>vs Prior</th></tr></thead>
+      <tbody>
+        <tr><td>Mar 1–10</td><td>₹1,24,500</td><td>₹14,200</td><td>₹8,400</td><td>₹22,600</td><td class="up">↑ 8.2%</td></tr>
+        <tr><td>Mar 11–20</td><td>₹1,38,200</td><td>₹15,800</td><td>₹9,100</td><td>₹24,900</td><td class="up">↑ 10.2%</td></tr>
+        <tr><td>Mar 21–31</td><td>₹98,400</td><td>₹11,200</td><td>₹6,400</td><td>₹17,600</td><td class="dn">↓ 2.4%</td></tr>
+      </tbody></table>
+    </div>
+  </div>`;
+}
+
+/* ─── CRM ─── */
+function buildCRM(){
+  const rows=[
+    {id:'OUS-PA-202503-0041',s:'Osram India',item:'LED Strips 5050',qty:'500 pcs',val:'₹42,500',cls:'s-rec',st:'Received'},
+    {id:'OUS-PA-202503-0040',s:'Havells Lighting',item:'Panel Lights 18W',qty:'200 pcs',val:'₹28,800',cls:'s-pro',st:'Processing'},
+    {id:'OUS-PA-202503-0039',s:'Philips LED',item:'Downlights 12W',qty:'150 pcs',val:'₹19,200',cls:'s-pen',st:'Pending'},
+    {id:'OUS-PA-202503-0038',s:'Syska LEDs',item:'Track Lights',qty:'80 pcs',val:'₹38,400',cls:'s-rec',st:'Received'},
+    {id:'OUS-PA-202503-0037',s:'Orient Electric',item:'Batten Lights',qty:'300 pcs',val:'₹22,100',cls:'s-del',st:'Delayed'},
+  ];
+  return `
+  <div class="crm-wrap">
+    <div class="crm-side">
+      <div class="crm-logo-bar">MR.<span>LIGHT</span></div>
+      ${[['Dashboard','chart'],['Purchase Orders','package'],['Quotations','file'],['Challans','truck'],['Warehouse','box'],['Stock Ledger','list'],['Audit Log','shield'],['Users','users']].map(([t,_],i)=>`<div class="crm-mi ${i===0?'active':''}">${t}${i===1?`<span class="crm-badge">5</span>`:''}${i===2?`<span class="crm-badge">12</span>`:''}</div>`).join('')}
+      <div style="margin-top:auto;padding:10px 14px;border-top:1px solid var(--bd)"><div style="font-size:.62rem;color:var(--mu)">Logged in as</div><div style="font-size:.73rem;color:var(--t);font-weight:500;margin-top:2px">Admin · Aniket</div></div>
+    </div>
+    <div class="crm-main">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;flex-wrap:wrap;gap:8px">
+        <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:.92rem;color:var(--wh)">Purchase Orders</div>
+        <button style="background:var(--t);color:var(--dk);border:none;padding:6px 14px;border-radius:3px;font-size:.71rem;font-weight:700;cursor:pointer;font-family:'DM Sans',sans-serif">+ New OUS</button>
+      </div>
+      <div class="kpi-grid" style="grid-template-columns:repeat(4,1fr);margin-bottom:14px">
+        ${[['41','Total Orders'],['₹3.2L','Total Value'],['28','Received'],['5','Pending']].map(([v,l])=>`<div class="kpi"><div class="kpi-val" style="font-size:1.2rem">${v}</div><div class="kpi-lbl" style="margin-top:4px">${l}</div></div>`).join('')}
+      </div>
+      <table class="dt"><thead><tr><th>OUS Number</th><th>Supplier</th><th>Items</th><th>Qty</th><th>Value</th><th>Status</th></tr></thead>
+      <tbody>${rows.map(r=>`<tr><td style="color:var(--t);font-size:.68rem;font-family:'Syne',sans-serif">${r.id}</td><td>${r.s}</td><td>${r.item}</td><td>${r.qty}</td><td style="font-weight:500">${r.val}</td><td><span class="status-pill ${r.cls}">${r.st}</span></td></tr>`).join('')}</tbody></table>
+      <div style="margin-top:14px">
+        <div style="font-family:'Syne',sans-serif;font-size:.73rem;font-weight:700;color:var(--wh);margin-bottom:10px">Inventory Auto-Management</div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+          ${[{t:'LED Strip 5050',i:1240,o:850,c:390},{t:'Panel Light 18W',i:600,o:480,c:120},{t:'Track Light Pro',i:340,o:200,c:140}].map(x=>`<div style="background:var(--dk3);border:1px solid var(--bd);border-radius:5px;padding:10px"><div style="color:var(--t);font-size:.71rem;font-weight:600;margin-bottom:6px;line-height:1.3">${x.t}</div>${[['Inward',x.i],['Outward',x.o],['Current',x.c]].map(([l,v],i)=>`<div style="display:flex;justify-content:space-between;font-size:.69rem;margin-bottom:3px"><span style="color:var(--mu)">${l}</span><span style="${i===2?'color:var(--t);font-weight:600':''}">${v}</span></div>`).join('')}</div>`).join('')}
+        </div>
+      </div>
+    </div>
+  </div>`;
+}
+
+/* ─── TASKFLOW ─── */
+function buildTaskflow(){
+  const tasks={
+    todo:[{t:'Install LED track lights — Khan Market',p:'Alok',d:'Mar 30',ok:true},{t:'Prepare Q1 Sales Report 2025',p:'Aniket',d:'Apr 2',ok:true}],
+    prog:[{t:'Warehouse inventory count — Sultanpur',p:'Sandeep',d:'Mar 28',ok:true},{t:'CRM data cleanup — March entries',p:'Mona',d:'Mar 29',ok:true}],
+    done:[{t:'Site visit — Noida office lighting',p:'Alok',d:'Mar 25',ok:true},{t:'Quotation ML-QT-202503-0014 sent',p:'Tavleen',d:'Mar 26',ok:true}],
+    delay:[{t:'Repair challan — Khan Market fixture',p:'Sandeep',d:'Mar 22',ok:false},{t:'Monthly purchase reconciliation',p:'Raj',d:'Mar 20',ok:false}],
+  };
+  return `
+  <div class="tf-wrap">
+    <div class="tf-side">
+      <div class="tf-logo-bar">Task<span>Flow</span></div>
+      ${[['All Tasks',true],['My Tasks',false],['Delayed',false],['Completed',false],['Team View',false],['Reports',false]].map(([t,a])=>`<div class="tf-mi ${a?'active':''}">${t}</div>`).join('')}
+      <div style="margin:10px 14px;padding:10px;background:var(--td);border:1px solid var(--bd);border-radius:5px">
+        <div style="font-size:.62rem;color:var(--t);font-weight:600;margin-bottom:3px">Session Active</div>
+        <div style="font-size:.68rem;color:var(--mu)">Admin · Aniket</div>
+      </div>
+    </div>
+    <div class="tf-main">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;flex-wrap:wrap;gap:8px">
+        <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:.9rem;color:var(--wh)">Job Assignment Board</div>
+        <button style="background:var(--t);color:var(--dk);border:none;padding:6px 14px;border-radius:3px;font-size:.71rem;font-weight:700;cursor:pointer;font-family:'DM Sans',sans-serif">+ New Task</button>
+      </div>
+      <div class="kpi-grid" style="grid-template-columns:repeat(4,1fr);margin-bottom:14px">
+        ${[['8','Total','var(--t)'],['2','Completed','#4ade80'],['2','Delayed','#f87171'],['2','In Progress','#fbbf24']].map(([v,l,c])=>`<div class="kpi"><div class="kpi-val" style="font-size:1.2rem;color:${c}">${v}</div><div class="kpi-lbl" style="margin-top:4px">${l}</div></div>`).join('')}
+      </div>
+      <div class="kanban">
+        <div class="kcol"><div class="kch tc">To Do (${tasks.todo.length})</div>${tasks.todo.map(t=>`<div class="ktask"><div class="ktask-title">${t.t}</div><div class="ktask-meta"><span class="${t.ok?'due-ok':'due-late'}">${t.d}</span></div><div class="ktask-person">${IC.user} ${t.p}</div></div>`).join('')}</div>
+        <div class="kcol"><div class="kch yc">In Progress (${tasks.prog.length})</div>${tasks.prog.map(t=>`<div class="ktask"><div class="ktask-title">${t.t}</div><div class="ktask-meta"><span class="${t.ok?'due-ok':'due-late'}">${t.d}</span></div><div class="ktask-person">${IC.user} ${t.p}</div></div>`).join('')}</div>
+        <div class="kcol"><div class="kch gc">Done (${tasks.done.length})</div>${tasks.done.map(t=>`<div class="ktask"><div class="ktask-title">${t.t}</div><div class="ktask-meta"><span class="${t.ok?'due-ok':'due-late'}">${t.d}</span></div><div class="ktask-person">${IC.user} ${t.p}</div></div>`).join('')}</div>
+        <div class="kcol"><div class="kch rc">Delayed (${tasks.delay.length})</div>${tasks.delay.map(t=>`<div class="ktask"><div class="ktask-title">${t.t}</div><div class="ktask-meta"><span class="${t.ok?'due-ok':'due-late'}">${t.d}</span></div><div class="ktask-person">${IC.user} ${t.p}</div></div>`).join('')}</div>
+      </div>
+    </div>
+  </div>`;
+}
+
+/* ─── SOCIAL ─── */
+function buildSocial(){
+  return `
+  <div class="sm-wrap">
+    <div class="sm-tabs">
+      ${['Instagram','Facebook','LinkedIn'].map((t,i)=>`<div class="sm-tab ${i===0?'active':''}">${t}</div>`).join('')}
+      <div style="margin-left:auto;display:flex;gap:8px;align-items:center">
+        <select style="background:var(--dk3);border:1px solid var(--bd);color:var(--mu);font-size:.7rem;padding:5px 10px;border-radius:3px;outline:none"><option>Mar 2025</option><option>Feb 2025</option></select>
+      </div>
+    </div>
+    <div class="kpi-grid" style="grid-template-columns:repeat(5,1fr);margin-bottom:16px">
+      ${[['12','Posts'],['48.2K','Total Reach'],['3,840','Likes'],['284','Comments'],['6.4%','Engagement']].map(([v,l])=>`<div class="kpi" style="text-align:center"><div class="kpi-val" style="font-size:1.2rem">${v}</div><div class="kpi-lbl" style="margin-top:4px">${l}</div></div>`).join('')}
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+      <div style="background:var(--card);border:1px solid var(--bd);border-radius:7px;padding:16px">
+        <div class="db-title">Post Reach by Week</div>
+        ${[['Week 1',62],['Week 2',78],['Week 3',91],['Week 4',85],['Week 5',74]].map(([l,v])=>`<div class="sm-bar-row"><div class="sm-bar-lbl">${l}</div><div class="sm-bar-track"><div class="sm-bar-fill" style="width:${v}%"></div></div><div class="sm-bar-val">${v}%</div></div>`).join('')}
+        <div class="db-title" style="margin-top:14px">Engagement by Content Type</div>
+        ${[['Reels',88],['Carousel',64],['Photo',42],['Story',35]].map(([l,v])=>`<div class="sm-bar-row"><div class="sm-bar-lbl">${l}</div><div class="sm-bar-track"><div class="sm-bar-fill" style="width:${v}%"></div></div><div class="sm-bar-val">${v}%</div></div>`).join('')}
+      </div>
+      <div style="background:var(--card);border:1px solid var(--bd);border-radius:7px;padding:16px">
+        <div class="db-title">Audience Split</div>
+        <svg viewBox="0 0 120 120" width="120" height="120" style="display:block;margin:0 auto 10px">
+          <circle cx="60" cy="60" r="44" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="22"/>
+          <circle cx="60" cy="60" r="44" fill="none" stroke="#00d4af" stroke-width="22" stroke-dasharray="${.42*276.5} 276.5" transform="rotate(-90 60 60)"/>
+          <circle cx="60" cy="60" r="44" fill="none" stroke="#006655" stroke-width="22" stroke-dasharray="${.31*276.5} 276.5" stroke-dashoffset="${-.42*276.5}" transform="rotate(-90 60 60)"/>
+          <circle cx="60" cy="60" r="44" fill="none" stroke="#003d2e" stroke-width="22" stroke-dasharray="${.27*276.5} 276.5" stroke-dashoffset="${(-.42-.31)*276.5}" transform="rotate(-90 60 60)"/>
+          <text x="60" y="57" text-anchor="middle" font-size="9" fill="white" font-family="Syne,sans-serif" font-weight="700">Audience</text>
+          <text x="60" y="68" text-anchor="middle" font-size="8" fill="#00d4af" font-family="DM Sans,sans-serif">3 Platforms</text>
+        </svg>
+        ${[['#00d4af','Instagram','42%'],['#006655','Facebook','31%'],['#003d2e','LinkedIn','27%']].map(([c,l,v])=>`<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><div style="display:flex;align-items:center;gap:7px"><div style="width:9px;height:9px;border-radius:50%;background:${c};flex-shrink:0"></div><span style="font-size:.72rem;color:var(--mu)">${l}</span></div><span style="font-size:.72rem;color:var(--t);font-weight:500">${v}</span></div>`).join('')}
+        <div class="db-title" style="margin-top:14px">Top Posts</div>
+        ${[['LED Panel Launch Reel','14.2K reach','8.2%'],['Lighting Design Tips','9.8K reach','6.4%'],['Khan Market Project','7.4K reach','5.1%']].map(([t,r,e])=>`<div style="display:flex;justify-content:space-between;align-items:flex-start;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.04);gap:8px"><div style="font-size:.71rem;color:var(--tx);line-height:1.4;flex:1">${t}</div><div style="text-align:right;flex-shrink:0"><div style="font-size:.69rem;color:var(--t);font-weight:500">${r}</div><div style="font-size:.63rem;color:var(--mu)">${e} eng.</div></div></div>`).join('')}
+      </div>
+    </div>
+  </div>`;
+}
+
+/* ─── CONTACT FORM ─── */
+function buildContact(){
+  return `
+  <div class="cf-wrap">
+    <div class="cf-form">
+      <div class="cf-logo">MR.<span>LIGHT</span> ILLUMINATION</div>
+      <div class="cf-sub">Khasra No.343, Behind Lata Greens, Sultanpur, New Delhi – 110030</div>
+      <label class="cf-label">Full Name</label><input class="cf-input" value="Rajesh Kumar Sharma">
+      <label class="cf-label">Address</label><input class="cf-input" value="B-24, Sector 15, Noida, UP">
+      <label class="cf-label">Contact Number</label><input class="cf-input" value="+91 98765 43210">
+      <label class="cf-label">Email Address</label><input class="cf-input" value="rajesh@company.com">
+      <label class="cf-label">Message (Optional)</label><textarea class="cf-textarea">Interested in LED panel lights — need quotation for 50 units.</textarea>
+      <button class="cf-submit" id="cf-btn" onclick="this.textContent='Saved to Google Sheets';this.style.background='#4ade80';setTimeout(()=>{this.textContent='Submit & Save to Sheet';this.style.background=''},2200)">Submit &amp; Save to Sheet</button>
+      <div style="margin-top:10px;font-size:.67rem;color:var(--mu);text-align:center;display:flex;align-items:center;justify-content:center;gap:6px">${IC.chart} Auto-saved to "Contact Info" sheet tab</div>
+    </div>
+    <div class="cf-right">
+      <div class="qr-box">
+        <div class="qr-title">Scan QR Code</div>
+        <svg viewBox="0 0 110 110" width="110" height="110" style="display:block;margin:0 auto 10px;background:white;border-radius:4px;padding:6px">
+          <rect width="110" height="110" fill="white"/>
+          <rect x="4" y="4" width="34" height="34" rx="3" fill="black"/><rect x="9" y="9" width="24" height="24" rx="2" fill="white"/><rect x="14" y="14" width="14" height="14" fill="black"/>
+          <rect x="72" y="4" width="34" height="34" rx="3" fill="black"/><rect x="77" y="9" width="24" height="24" rx="2" fill="white"/><rect x="82" y="14" width="14" height="14" fill="black"/>
+          <rect x="4" y="72" width="34" height="34" rx="3" fill="black"/><rect x="9" y="77" width="24" height="24" rx="2" fill="white"/><rect x="14" y="82" width="14" height="14" fill="black"/>
+          <rect x="46" y="4" width="6" height="6" fill="black"/><rect x="56" y="4" width="6" height="6" fill="black"/><rect x="46" y="14" width="6" height="6" fill="black"/><rect x="56" y="14" width="6" height="6" fill="black"/><rect x="64" y="14" width="6" height="6" fill="black"/>
+          <rect x="46" y="46" width="6" height="6" fill="black"/><rect x="56" y="46" width="6" height="6" fill="black"/><rect x="66" y="46" width="6" height="6" fill="black"/><rect x="76" y="46" width="6" height="6" fill="black"/><rect x="86" y="46" width="6" height="6" fill="black"/><rect x="96" y="46" width="6" height="6" fill="black"/>
+          <rect x="46" y="56" width="6" height="6" fill="black"/><rect x="66" y="56" width="6" height="6" fill="black"/><rect x="86" y="56" width="6" height="6" fill="black"/>
+          <rect x="46" y="66" width="6" height="6" fill="black"/><rect x="56" y="66" width="6" height="6" fill="black"/><rect x="76" y="66" width="6" height="6" fill="black"/><rect x="96" y="66" width="6" height="6" fill="black"/>
+          <rect x="46" y="76" width="6" height="6" fill="black"/><rect x="66" y="76" width="6" height="6" fill="black"/><rect x="86" y="76" width="6" height="6" fill="black"/>
+          <rect x="46" y="86" width="6" height="6" fill="black"/><rect x="56" y="86" width="6" height="6" fill="black"/><rect x="76" y="86" width="6" height="6" fill="black"/><rect x="96" y="86" width="6" height="6" fill="black"/>
+          <rect x="46" y="96" width="6" height="6" fill="black"/><rect x="66" y="96" width="6" height="6" fill="black"/><rect x="86" y="96" width="6" height="6" fill="black"/>
+        </svg>
+        <div style="font-size:.68rem;color:var(--mu);text-align:center;line-height:1.5">Auto-generated from deployment URL<br>via QRCode.js library</div>
+        <button class="qr-dl" onclick="this.innerHTML='Downloading...';setTimeout(()=>{this.innerHTML='${IC.dl} Download as PNG'},1800)">${IC.dl} Download as PNG</button>
+      </div>
+      <div class="recent-box">
+        <h4>Recent Contacts Saved</h4>
+        ${[{n:'Rajesh K.',l:'Noida, UP'},{n:'Priya M.',l:'Khan Market, Delhi'},{n:'Amit S.',l:'Gurgaon, HR'}].map(c=>`<div class="contact-row"><div class="cr-av">${c.n[0]}</div><div><div class="cr-name">${c.n}</div><div class="cr-loc">${c.l}</div></div><div style="margin-left:auto;font-size:.65rem;color:#4ade80;display:flex;align-items:center;gap:4px">${IC.check} Saved</div></div>`).join('')}
+      </div>
+    </div>
+  </div>`;
+}
+
+/* ─── POWER BI ─── */
+function buildPBI(){
+  const mo=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const sv=[82,95,110,103,128,145,118,134,156,168,184,0];
+  const mx=Math.max(...sv);
+  return `
+  <div class="pbi-wrap">
+    <div class="pbi-header">
+      <h2>MIS Executive Report — 2025</h2>
+      <div class="pbi-filters">${['Daily','Weekly','Monthly','Custom'].map((t,i)=>`<span class="pf ${i===2?'active':''}">${t}</span>`).join('')}</div>
+    </div>
+    <div class="kpi-grid" style="grid-template-columns:repeat(5,1fr);margin-bottom:14px">
+      ${[['₹28.5L','Total Revenue','↑ 18.4%','up'],['1,248','Orders','↑ 12.1%','up'],['98.2%','Data Accuracy','↑ 2.4%','up'],['4.2 hrs','Report Time','↓ 38%','up'],['3','Active Depts','Sales·Wh·CS','']].map(([v,l,c,t])=>`<div class="kpi"><div class="kpi-val" style="font-size:1.15rem">${v}</div><div class="kpi-lbl" style="margin-top:4px">${l}</div><div class="kpi-chg ${t}" style="font-size:.64rem;margin-top:4px">${c}</div></div>`).join('')}
+    </div>
+    <div style="display:grid;grid-template-columns:1.5fr 1fr;gap:14px;margin-bottom:14px">
+      <div style="background:var(--card);border:1px solid var(--bd);border-radius:7px;padding:16px">
+        <div class="db-title">Monthly Revenue Trend <span>₹ Thousands · Automated from Sheets</span></div>
+        <div class="month-bars">${sv.map((v,i)=>`<div class="mb" style="height:${v?Math.round((v/mx)*86):3}px;${i===11?'opacity:.18':''}" title="${mo[i]}: ₹${v}K"></div>`).join('')}</div>
+        <div class="month-lbls">${mo.map(m=>`<div class="ml">${m[0]}</div>`).join('')}</div>
+        <div style="margin-top:14px;display:flex;flex-direction:column;gap:7px">
+          ${[['Inventory Accuracy',96],['Order Fulfillment',89],['Customer SLA',94]].map(([l,v])=>`<div><div style="display:flex;justify-content:space-between;font-size:.67rem;margin-bottom:3px"><span style="color:var(--mu)">${l}</span><span style="color:var(--t)">${v}%</span></div><div class="prog-bar"><div class="prog-fill" style="width:${v}%"></div></div></div>`).join('')}
+        </div>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--bd);border-radius:7px;padding:16px">
+        <div class="db-title">Department Breakdown</div>
+        <svg viewBox="0 0 120 120" width="110" height="110" style="display:block;margin:0 auto 10px">
+          <circle cx="60" cy="60" r="44" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="24"/>
+          <circle cx="60" cy="60" r="44" fill="none" stroke="#00d4af" stroke-width="24" stroke-dasharray="${.48*276.5} 276.5" transform="rotate(-90 60 60)"/>
+          <circle cx="60" cy="60" r="44" fill="none" stroke="#006655" stroke-width="24" stroke-dasharray="${.31*276.5} 276.5" stroke-dashoffset="${-.48*276.5}" transform="rotate(-90 60 60)"/>
+          <circle cx="60" cy="60" r="44" fill="none" stroke="#003d2e" stroke-width="24" stroke-dasharray="${.21*276.5} 276.5" stroke-dashoffset="${(-.48-.31)*276.5}" transform="rotate(-90 60 60)"/>
+          <text x="60" y="56" text-anchor="middle" font-size="9" fill="white" font-family="Syne,sans-serif" font-weight="700">Dept</text>
+          <text x="60" y="67" text-anchor="middle" font-size="8" fill="#00d4af">Split</text>
+        </svg>
+        ${[['#00d4af','Sales','48%'],['#006655','Warehouse','31%'],['#003d2e','Customer Svc','21%']].map(([c,l,v])=>`<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:7px"><div style="display:flex;align-items:center;gap:7px"><div style="width:9px;height:9px;border-radius:50%;background:${c};flex-shrink:0"></div><span style="font-size:.72rem;color:var(--mu)">${l}</span></div><span style="font-size:.72rem;color:var(--t);font-weight:500">${v}</span></div>`).join('')}
+      </div>
+    </div>
+    <div style="background:var(--card);border:1px solid var(--bd);border-radius:7px;padding:16px">
+      <div class="db-title">Recent MIS Reports</div>
+      <table class="dt"><thead><tr><th>Date</th><th>Dept</th><th>Report Type</th><th>Records</th><th>Accuracy</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>Mar 28</td><td>Sales</td><td>Daily MIS</td><td>284</td><td>99.1%</td><td><span class="status-pill s-rec">Auto-Generated</span></td></tr>
+        <tr><td>Mar 27</td><td>Warehouse</td><td>Inventory Count</td><td>1,240</td><td>97.8%</td><td><span class="status-pill s-rec">Verified</span></td></tr>
+        <tr><td>Mar 26</td><td>Sales</td><td>Weekly Summary</td><td>1,842</td><td>98.4%</td><td><span class="status-pill s-pro">Processing</span></td></tr>
+        <tr><td>Mar 25</td><td>Customer Svc</td><td>SLA Report</td><td>94</td><td>100%</td><td><span class="status-pill s-rec">Complete</span></td></tr>
+      </tbody></table>
+    </div>
+  </div>`;
+}
+
+/* ─── MINI PREVIEWS ─── */
+function miniKPI(v,l){return `<div style="background:var(--card);border:1px solid var(--bd);border-radius:4px;padding:9px"><div style="font-family:'Syne',sans-serif;font-size:.88rem;font-weight:800;color:var(--t)">${v}</div><div style="font-size:.6rem;color:var(--mu);margin-top:3px">${l}</div></div>`;}
+function miniBar(pct,clr){return `<div style="flex:${pct};background:${clr||'linear-gradient(180deg,var(--t),#003)'};border-radius:2px 2px 0 0;height:${pct}%;min-height:3px"></div>`;}
+function miniRow(lbl,val,ok){return `<div style="display:flex;justify-content:space-between;align-items:center;padding:6px 10px;background:var(--card);border:1px solid var(--bd);border-radius:3px;margin-bottom:5px;font-size:.7rem"><span style="color:var(--mu)">${lbl}</span><span style="color:${ok===false?'#f87171':ok===true?'#4ade80':'var(--t)'};font-weight:500">${val}</span></div>`;}
+
+document.getElementById('prev-sales').innerHTML=`<div style="padding:14px">
+  <div style="font-family:'Syne',sans-serif;font-size:.75rem;font-weight:700;color:var(--wh);margin-bottom:10px">Sales Intelligence</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px">
+    ${miniKPI('₹28.5L','Total Sales')}${miniKPI('82%','Target Hit')}${miniKPI('₹9,240','Daily Rate')}${miniKPI('₹4.22L','GST')}
+  </div>
+  <div style="font-size:.63rem;color:var(--mu);margin-bottom:5px">Heat Strip — Monthly Achievement</div>
+  <div style="display:flex;gap:2px;margin-bottom:10px">
+    ${['#002','#003','#005','#007','#009','#00b','#00b','#00c','#00d4af','#00d4af','#00d4af','#111'].map(c=>`<div style="flex:1;height:16px;background:${c};border-radius:2px"></div>`).join('')}
+  </div>
+  <div style="font-size:.63rem;color:var(--mu);margin-bottom:5px">Monthly Revenue</div>
+  <div style="display:flex;align-items:flex-end;gap:2px;height:50px">
+    ${[55,66,78,71,84,98,79,91,100,100,100,8].map(h=>`<div style="flex:1;background:linear-gradient(180deg,var(--t),#003);border-radius:2px 2px 0 0;height:${h}%;min-height:2px;opacity:${h<10?.2:1}"></div>`).join('')}
+  </div>
+  <div style="margin-top:10px;font-size:.63rem;color:var(--mu);text-align:center">Click Open Demo to explore →</div>
+</div>`;
+
+document.getElementById('prev-crm').innerHTML=`<div style="padding:14px">
+  <div style="font-family:'Syne',sans-serif;font-size:.75rem;font-weight:700;color:var(--wh);margin-bottom:10px">CRM Suite v11</div>
+  <div style="display:flex;gap:5px;margin-bottom:10px;flex-wrap:wrap">
+    ${['Dashboard','Orders','Quotations','Challans'].map((t,i)=>`<div style="font-size:.63rem;padding:3px 8px;border-radius:2px;${i===0?'background:var(--td);color:var(--t);border:1px solid var(--bd)':'color:var(--mu)'}">${t}</div>`).join('')}
+  </div>
+  ${miniRow('OUS-PA-202503-0041','Received',true)}
+  ${miniRow('OUS-PA-202503-0040','Processing',null)}
+  ${miniRow('OUS-PA-202503-0039','Pending',null)}
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-top:8px">
+    ${[['LED Strip','390'],['Panel 18W','120'],['Track Light','140']].map(([l,v])=>`<div style="background:var(--card);border:1px solid var(--bd);border-radius:3px;padding:6px;text-align:center"><div style="font-size:.62rem;color:var(--mu)">${l}</div><div style="font-size:.8rem;font-weight:700;color:var(--t)">${v}</div><div style="font-size:.58rem;color:var(--mu)">units</div></div>`).join('')}
+  </div>
+  <div style="margin-top:8px;font-size:.63rem;color:var(--mu);text-align:center">Click Open Demo to explore →</div>
+</div>`;
+
+document.getElementById('prev-taskflow').innerHTML=`<div style="padding:14px">
+  <div style="font-family:'Syne',sans-serif;font-size:.75rem;font-weight:700;color:var(--wh);margin-bottom:10px">TaskFlow Kanban</div>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-bottom:10px">
+    ${[['8','Total','var(--t)'],['2','Done','#4ade80'],['2','Late','#f87171'],['2','Prog','#fbbf24']].map(([v,l,c])=>`<div style="background:var(--card);border:1px solid var(--bd);border-radius:3px;padding:6px;text-align:center"><div style="font-family:'Syne',sans-serif;font-size:.9rem;font-weight:800;color:${c}">${v}</div><div style="font-size:.58rem;color:var(--mu)">${l}</div></div>`).join('')}
+  </div>
+  ${[['To Do','LED track lights — Khan Market','Alok','var(--t)'],['In Progress','Warehouse inventory count','Sandeep','#fbbf24'],['Delayed','Repair challan — Khan Market','Raj','#f87171']].map(([st,t,p,c])=>`<div style="background:var(--card);border:1px solid var(--bd);border-radius:3px;padding:7px;margin-bottom:5px"><div style="font-size:.62rem;color:${c};margin-bottom:2px">${st}</div><div style="font-size:.7rem;color:var(--tx);line-height:1.3">${t}</div><div style="font-size:.62rem;color:var(--mu);margin-top:3px">${p}</div></div>`).join('')}
+  <div style="margin-top:6px;font-size:.63rem;color:var(--mu);text-align:center">Click Open Demo to explore →</div>
+</div>`;
+
+document.getElementById('prev-social').innerHTML=`<div style="padding:14px">
+  <div style="font-family:'Syne',sans-serif;font-size:.75rem;font-weight:700;color:var(--wh);margin-bottom:10px">Social Analytics — 3D</div>
+  <div style="display:flex;gap:5px;margin-bottom:10px;flex-wrap:wrap">
+    ${['Instagram','Facebook','LinkedIn'].map((t,i)=>`<div style="font-size:.63rem;padding:3px 8px;border-radius:2px;${i===0?'background:var(--td);color:var(--t);border:1px solid var(--bd)':'color:var(--mu)'}">${t}</div>`).join('')}
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-bottom:10px">
+    ${miniKPI('48.2K','Reach')}${miniKPI('3.8K','Likes')}${miniKPI('6.4%','Engage')}
+  </div>
+  ${[['Week 1',62],['Week 2',78],['Week 3',91],['Week 4',85]].map(([w,v])=>`<div style="display:flex;align-items:center;gap:7px;margin-bottom:5px"><div style="font-size:.62rem;color:var(--mu);width:40px">${w}</div><div style="flex:1;height:5px;background:rgba(255,255,255,.07);border-radius:3px;overflow:hidden"><div style="width:${v}%;height:100%;background:var(--t)"></div></div><div style="font-size:.62rem;color:var(--t);width:26px;text-align:right">${v}%</div></div>`).join('')}
+  <div style="margin-top:8px;font-size:.63rem;color:var(--mu);text-align:center">Click Open Demo to explore →</div>
+</div>`;
+
+document.getElementById('prev-contact').innerHTML=`<div style="padding:14px">
+  <div style="font-family:'Syne',sans-serif;font-size:.75rem;font-weight:700;color:var(--wh);margin-bottom:10px">Contact + QR System</div>
+  ${['Full Name','Address','Contact No.','Email'].map(f=>`<div style="background:var(--dk3);border:1px solid var(--bd);border-radius:3px;padding:6px 10px;margin-bottom:6px;font-size:.7rem;color:var(--mu)">${f}...</div>`).join('')}
+  <div style="background:var(--t);color:var(--dk);padding:7px;border-radius:3px;text-align:center;font-size:.7rem;font-weight:700;margin-bottom:10px">Submit &amp; Save to Sheet</div>
+  <div style="display:flex;align-items:center;gap:10px;background:var(--dk3);border:1px solid var(--bd);border-radius:5px;padding:10px">
+    <svg viewBox="0 0 60 60" width="52" height="52" style="background:white;border-radius:3px;flex-shrink:0">
+      <rect width="60" height="60" fill="white"/>
+      <rect x="3" y="3" width="20" height="20" rx="2" fill="black"/><rect x="6" y="6" width="14" height="14" rx="1" fill="white"/><rect x="9" y="9" width="8" height="8" fill="black"/>
+      <rect x="37" y="3" width="20" height="20" rx="2" fill="black"/><rect x="40" y="6" width="14" height="14" rx="1" fill="white"/><rect x="43" y="9" width="8" height="8" fill="black"/>
+      <rect x="3" y="37" width="20" height="20" rx="2" fill="black"/><rect x="6" y="40" width="14" height="14" rx="1" fill="white"/><rect x="9" y="43" width="8" height="8" fill="black"/>
+      <rect x="27" y="27" width="6" height="6" fill="black"/><rect x="37" y="27" width="6" height="6" fill="black"/><rect x="47" y="27" width="6" height="6" fill="black"/>
+      <rect x="27" y="37" width="6" height="6" fill="black"/><rect x="47" y="37" width="6" height="6" fill="black"/>
+      <rect x="27" y="47" width="6" height="6" fill="black"/><rect x="37" y="47" width="6" height="6" fill="black"/><rect x="47" y="47" width="6" height="6" fill="black"/>
+    </svg>
+    <div><div style="color:var(--t);font-size:.67rem;font-weight:600">QR Auto-Generated</div><div style="color:var(--mu);font-size:.62rem;margin-top:2px">PNG Download Ready</div></div>
+  </div>
+  <div style="margin-top:8px;font-size:.63rem;color:var(--mu);text-align:center">Click Open Demo to explore →</div>
+</div>`;
+
+document.getElementById('prev-pbi').innerHTML=`<div style="padding:14px">
+  <div style="font-family:'Syne',sans-serif;font-size:.75rem;font-weight:700;color:var(--wh);margin-bottom:10px">Power BI MIS Suite</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px">
+    ${miniKPI('₹28.5L','Revenue +18.4%')}${miniKPI('1,248','Orders +12.1%')}${miniKPI('98.2%','Data Accuracy')}${miniKPI('↓38%','Report Time')}
+  </div>
+  <div style="font-size:.63rem;color:var(--mu);margin-bottom:5px">Monthly Revenue Trend</div>
+  <div style="display:flex;align-items:flex-end;gap:2px;height:44px;margin-bottom:8px">
+    ${[45,52,60,57,70,80,65,74,86,92,100,6].map(h=>`<div style="flex:1;background:linear-gradient(180deg,var(--t),#003);border-radius:1px 1px 0 0;height:${h}%;min-height:2px;opacity:${h<10?.2:1}"></div>`).join('')}
+  </div>
+  ${[['Sales','48%'],['Warehouse','31%'],['Customer Svc','21%']].map(([l,v])=>`<div style="display:flex;align-items:center;gap:6px;margin-bottom:5px"><span style="font-size:.63rem;color:var(--mu);width:78px">${l}</span><div style="flex:1;height:5px;background:rgba(255,255,255,.07);border-radius:3px;overflow:hidden"><div style="width:${v};height:100%;background:var(--t)"></div></div><span style="font-size:.63rem;color:var(--t);width:28px;text-align:right">${v}</span></div>`).join('')}
+  <div style="margin-top:8px;font-size:.63rem;color:var(--mu);text-align:center">Click Open Demo to explore →</div>
+</div>`;
+
+/* ─── SCROLL ANIMATION ─── */
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('vis')}),{threshold:.08});
+document.querySelectorAll('.fin').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
